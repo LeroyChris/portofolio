@@ -1,0 +1,8 @@
+{
+  "order": 2,
+  "title": "Telegram Event Registration (n8n)",
+  "description": "Self-hosted n8n automation for Telegram event registration with PostgreSQL schema, Docker Compose, and Cloudflare Tunnel callback routing.",
+  "stack": ["n8n", "Docker", "PostgreSQL", "Cloudflare Tunnel"],
+  "repo": "https://github.com/LeroyChris/telegram-event-registration-n8n",
+  "demo": ""
+}

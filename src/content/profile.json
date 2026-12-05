@@ -1,0 +1,13 @@
+{
+  "name": "Leroy Christopher Gerson",
+  "tagline": "Data Science Student building Data Pipelines & Automation",
+  "about": "I'm a Data Science student at Cakrawala University in South Jakarta, focused on data engineering and analytics. I like turning messy data into clean, tested models — building ETL pipelines with Python and SQL, modeling star schemas in PostgreSQL, and shipping dbt transformations people can actually trust.\nRecently I built an end-to-end dbt analytics layer on Dockerized PostgreSQL for investor reporting, and an n8n + PostgreSQL automation for event registration. I care about documentation and reproducibility, so every project ships with tests, lineage, and a clear README.\nI'm currently looking for Data Engineer / Analytics Engineering internships where I can keep building reliable data platforms.",
+  "location": "South Jakarta, Indonesia",
+  "languages": "Indonesian (native), English (professional)",
+  "email": "leroy.christopher.g@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/leroy-gerson/",
+  "github": "https://github.com/LeroyChris",
+  "cv": "/Curriculum Vitae.pdf",
+  "photo": "/profile.jpg",
+  "formspreeId": "mdezokap"
+}

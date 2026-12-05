@@ -1,0 +1,46 @@
+backend:
+  name: github
+  repo: LeroyChris/portofolio
+  branch: main
+
+# Enables editing via `npm run cms` during local development.
+local_backend: true
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: profile
+    label: Profile
+    files:
+      - name: profile
+        label: Profile
+        file: src/content/profile.json
+        fields:
+          - { label: Name, name: name, widget: string }
+          - { label: Tagline, name: tagline, widget: string }
+          - { label: About, name: about, widget: text }
+          - { label: Location, name: location, widget: string }
+          - { label: Languages, name: languages, widget: string }
+          - { label: Public email, name: email, widget: string }
+          - { label: LinkedIn URL, name: linkedin, widget: string }
+          - { label: GitHub URL, name: github, widget: string }
+          - { label: CV file path, name: cv, widget: string }
+          - { label: Photo, name: photo, widget: image }
+          - { label: Formspree ID, name: formspreeId, widget: string }
+
+  - name: projects
+    label: Projects
+    label_singular: Project
+    folder: src/content/projects
+    create: true
+    extension: json
+    format: json
+    slug: "{{slug}}"
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Description, name: description, widget: text }
+      - { label: Tech stack, name: stack, widget: list, default: [] }
+      - { label: Repo URL, name: repo, widget: string, required: false }
+      - { label: Live demo URL, name: demo, widget: string, required: false }
+      - { label: Order, name: order, widget: number, value_type: int, default: 99 }

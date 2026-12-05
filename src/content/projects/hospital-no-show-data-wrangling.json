@@ -1,0 +1,8 @@
+{
+  "order": 3,
+  "title": "Hospital No-Show Data Wrangling",
+  "description": "Data wrangling and exploration on a patient no-show dataset: duplicate users, null amounts, outlier IDs, and attendance-pattern insights.",
+  "stack": ["Python", "Pandas", "Jupyter", "Matplotlib"],
+  "repo": "https://github.com/LeroyChris/hospital-no-show-data-wrangling",
+  "demo": ""
+}
