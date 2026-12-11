@@ -1,7 +1,13 @@
 {
   "order": 3,
-  "title": "Hospital No-Show Data Wrangling",
-  "description": "Data wrangling and exploration on a patient no-show dataset: duplicate users, null amounts, outlier IDs, and attendance-pattern insights.",
+  "title": {
+    "en": "Hospital No-Show Data Wrangling",
+    "id": "Wrangling Data No-Show Rumah Sakit"
+  },
+  "description": {
+    "en": "Data wrangling and exploration on a patient no-show dataset: duplicate users, null amounts, outlier IDs, and attendance-pattern insights.",
+    "id": "Wrangling dan eksplorasi data pada dataset pasien no-show: pengguna duplikat, nilai null, ID outlier, dan insight pola kehadiran."
+  },
   "stack": ["Python", "Pandas", "Jupyter", "Matplotlib"],
   "repo": "https://github.com/LeroyChris/hospital-no-show-data-wrangling",
   "demo": ""

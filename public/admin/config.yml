@@ -9,6 +9,8 @@ local_backend: true
 media_folder: "public/uploads"
 public_folder: "/uploads"
 
+# Bilingual helper: every text field is an { en, id } object so the site can
+# switch languages. Keep both languages filled in.
 collections:
   - name: profile
     label: Profile
@@ -18,16 +20,120 @@ collections:
         file: src/content/profile.json
         fields:
           - { label: Name, name: name, widget: string }
-          - { label: Tagline, name: tagline, widget: string }
-          - { label: About, name: about, widget: text }
-          - { label: Location, name: location, widget: string }
-          - { label: Languages, name: languages, widget: string }
+          - label: Tagline
+            name: tagline
+            widget: object
+            fields:
+              - { label: English, name: en, widget: string }
+              - { label: Indonesia, name: id, widget: string }
+          - label: About
+            name: about
+            widget: object
+            fields:
+              - { label: English, name: en, widget: text }
+              - { label: Indonesia, name: id, widget: text }
+          - label: Location
+            name: location
+            widget: object
+            fields:
+              - { label: English, name: en, widget: string }
+              - { label: Indonesia, name: id, widget: string }
+          - label: Languages
+            name: languages
+            widget: object
+            fields:
+              - { label: English, name: en, widget: string }
+              - { label: Indonesia, name: id, widget: string }
           - { label: Public email, name: email, widget: string }
           - { label: LinkedIn URL, name: linkedin, widget: string }
           - { label: GitHub URL, name: github, widget: string }
           - { label: CV file path, name: cv, widget: string }
           - { label: Photo, name: photo, widget: image }
           - { label: Formspree ID, name: formspreeId, widget: string }
+          - label: Experience
+            name: experience
+            widget: list
+            summary: "{{fields.role.en}} — {{fields.org}}"
+            fields:
+              - { label: Type, name: type, widget: select, options: [Professional, Organization], default: Professional }
+              - { label: Organization, name: org, widget: string }
+              - label: Role
+                name: role
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: string }
+                  - { label: Indonesia, name: id, widget: string }
+              - label: Period
+                name: period
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: string }
+                  - { label: Indonesia, name: id, widget: string }
+              - label: Location
+                name: location
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: string }
+                  - { label: Indonesia, name: id, widget: string }
+              - label: Points
+                name: points
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: list, default: [] }
+                  - { label: Indonesia, name: id, widget: list, default: [] }
+          - label: Skills
+            name: skills
+            widget: list
+            summary: "{{fields.group.en}}"
+            fields:
+              - label: Group
+                name: group
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: string }
+                  - { label: Indonesia, name: id, widget: string }
+              - { label: Items, name: items, widget: list, default: [] }
+          - label: Education
+            name: education
+            widget: object
+            fields:
+              - { label: School, name: school, widget: string }
+              - label: Degree
+                name: degree
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: string }
+                  - { label: Indonesia, name: id, widget: string }
+              - label: Period
+                name: period
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: string }
+                  - { label: Indonesia, name: id, widget: string }
+              - { label: GPA, name: gpa, widget: string }
+              - label: Honors
+                name: honors
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: string }
+                  - { label: Indonesia, name: id, widget: string }
+          - label: Achievements
+            name: achievements
+            widget: list
+            summary: "{{fields.title.en}}"
+            fields:
+              - label: Title
+                name: title
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: string }
+                  - { label: Indonesia, name: id, widget: string }
+              - label: Detail
+                name: detail
+                widget: object
+                fields:
+                  - { label: English, name: en, widget: text }
+                  - { label: Indonesia, name: id, widget: text }
 
   - name: projects
     label: Projects
@@ -38,8 +144,18 @@ collections:
     format: json
     slug: "{{slug}}"
     fields:
-      - { label: Title, name: title, widget: string }
-      - { label: Description, name: description, widget: text }
+      - label: Title
+        name: title
+        widget: object
+        fields:
+          - { label: English, name: en, widget: string }
+          - { label: Indonesia, name: id, widget: string }
+      - label: Description
+        name: description
+        widget: object
+        fields:
+          - { label: English, name: en, widget: text }
+          - { label: Indonesia, name: id, widget: text }
       - { label: Tech stack, name: stack, widget: list, default: [] }
       - { label: Repo URL, name: repo, widget: string, required: false }
       - { label: Live demo URL, name: demo, widget: string, required: false }

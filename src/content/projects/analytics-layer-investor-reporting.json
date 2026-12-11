@@ -1,7 +1,13 @@
 {
   "order": 1,
-  "title": "Analytics Layer for Investor Reporting",
-  "description": "End-to-end dbt pipeline on containerized PostgreSQL that transforms raw fintech CSV into a tested 4-table star schema and monthly investor KPI marts (Revenue, MAU, ARPU).",
+  "title": {
+    "en": "Analytics Layer for Investor Reporting",
+    "id": "Lapisan Analitik untuk Pelaporan Investor"
+  },
+  "description": {
+    "en": "End-to-end dbt pipeline on containerized PostgreSQL that transforms raw fintech CSV into a tested 4-table star schema and monthly investor KPI marts (Revenue, MAU, ARPU).",
+    "id": "Pipeline dbt end-to-end di PostgreSQL ber-container yang mengubah CSV fintech mentah menjadi star schema 4 tabel yang teruji dan mart KPI investor bulanan (Revenue, MAU, ARPU)."
+  },
   "stack": ["dbt", "PostgreSQL", "Docker", "SQL"],
   "repo": "https://github.com/LeroyChris/analytics-layer-investor-reporting",
   "demo": "https://leroychris.github.io/analytics-layer-investor-reporting/#!/overview"

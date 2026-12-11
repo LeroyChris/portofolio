@@ -1,7 +1,13 @@
 {
   "order": 4,
-  "title": "Competition Listings Scraper — Student Government",
-  "description": "Automated web scraper that aggregates external competition listings for Cakrawala University students (Tech Sub-Division, Intellectual & Career Development).",
+  "title": {
+    "en": "Competition Listings Scraper — Student Government",
+    "id": "Scraper Info Kompetisi — Badan Mahasiswa"
+  },
+  "description": {
+    "en": "Automated web scraper that aggregates external competition listings for Cakrawala University students (Tech Sub-Division, Intellectual & Career Development).",
+    "id": "Web scraper otomatis yang menghimpun informasi kompetisi eksternal untuk mahasiswa Cakrawala University (Sub-Divisi Teknologi, Pengembangan Intelektual & Karier)."
+  },
   "stack": ["Python", "Web Scraping", "Automation"],
   "repo": "https://github.com/LeroyChris/compScraper-v2",
   "demo": ""

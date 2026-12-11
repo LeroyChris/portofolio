@@ -1,13 +1,118 @@
 {
   "name": "Leroy Christopher Gerson",
-  "tagline": "Data Science Student building Data Pipelines & Automation",
-  "about": "I'm a Data Science student at Cakrawala University in South Jakarta, focused on data engineering and analytics. I like turning messy data into clean, tested models — building ETL pipelines with Python and SQL, modeling star schemas in PostgreSQL, and shipping dbt transformations people can actually trust.\nRecently I built an end-to-end dbt analytics layer on Dockerized PostgreSQL for investor reporting, and an n8n + PostgreSQL automation for event registration. I care about documentation and reproducibility, so every project ships with tests, lineage, and a clear README.\nI'm currently looking for Data Engineer / Analytics Engineering internships where I can keep building reliable data platforms.",
-  "location": "South Jakarta, Indonesia",
-  "languages": "Indonesian (native), English (professional)",
+  "tagline": {
+    "en": "Data Science Student building Data Pipelines & Automation",
+    "id": "Mahasiswa Data Science yang membangun Data Pipeline & Otomasi"
+  },
+  "about": {
+    "en": "I'm a Data Science student at Cakrawala University in South Jakarta, focused on data engineering and analytics. I like turning messy data into clean, tested models — building ETL pipelines with Python and SQL, modeling star schemas in PostgreSQL, and shipping dbt transformations people can actually trust.\nRecently I built an end-to-end dbt analytics layer on Dockerized PostgreSQL for investor reporting, and an n8n + PostgreSQL automation for event registration. I care about documentation and reproducibility, so every project ships with tests, lineage, and a clear README.\nI'm currently looking for Data Engineer / Analytics Engineering internships where I can keep building reliable data platforms.",
+    "id": "Saya mahasiswa Data Science di Cakrawala University, Jakarta Selatan, yang berfokus pada data engineering dan analitik. Saya suka mengubah data berantakan menjadi model yang bersih dan teruji — membangun pipeline ETL dengan Python dan SQL, memodelkan star schema di PostgreSQL, dan merilis transformasi dbt yang bisa dipercaya.\nBaru-baru ini saya membangun lapisan analitik dbt end-to-end di PostgreSQL ber-Docker untuk pelaporan investor, serta otomasi n8n + PostgreSQL untuk registrasi acara. Saya peduli pada dokumentasi dan reproduksibilitas, jadi setiap proyek hadir dengan tes, lineage, dan README yang jelas.\nSaat ini saya mencari magang Data Engineer / Analytics Engineering untuk terus membangun platform data yang andal."
+  },
+  "location": { "en": "South Jakarta, Indonesia", "id": "Jakarta Selatan, Indonesia" },
+  "languages": {
+    "en": "Indonesian (native), English (professional)",
+    "id": "Bahasa Indonesia (asli), Inggris (profesional)"
+  },
   "email": "leroy.christopher.g@gmail.com",
   "linkedin": "https://www.linkedin.com/in/leroy-gerson/",
   "github": "https://github.com/LeroyChris",
   "cv": "/Curriculum Vitae.pdf",
   "photo": "/profile.jpg",
-  "formspreeId": "mdezokap"
+  "formspreeId": "mdezokap",
+  "experience": [
+    {
+      "type": "Professional",
+      "org": "PT Benih Investasi Teknologi (Seeds)",
+      "period": { "en": "Apr 2026 – Jul 2026", "id": "Apr 2026 – Jul 2026" },
+      "location": { "en": "Remote · South Jakarta", "id": "Remote · Jakarta Selatan" },
+      "role": { "en": "Data Engineer Intern", "id": "Magang Data Engineer" },
+      "points": {
+        "en": [
+          "Designed a 4-table star schema (dim_users, dim_date, fact_user_activity, fact_transaction) for MAU/WAU/DAU reporting.",
+          "Built ETL pipelines in Python (Pandas, SQLAlchemy) to ingest 391,800+ user profiles and 1M+ activity rows into PostgreSQL with strict validation."
+        ],
+        "id": [
+          "Merancang star schema 4 tabel (dim_users, dim_date, fact_user_activity, fact_transaction) untuk pelaporan MAU/WAU/DAU.",
+          "Membangun pipeline ETL dengan Python (Pandas, SQLAlchemy) untuk memuat 391.800+ profil pengguna dan 1 juta+ baris aktivitas ke PostgreSQL dengan validasi ketat."
+        ]
+      }
+    },
+    {
+      "type": "Professional",
+      "org": "Zenith Academy / LSP IDATI",
+      "period": { "en": "Apr 2026 – Jul 2026", "id": "Apr 2026 – Jul 2026" },
+      "location": { "en": "South Jakarta", "id": "Jakarta Selatan" },
+      "role": { "en": "Administrative Intern", "id": "Magang Administrasi" },
+      "points": {
+        "en": [
+          "Verified 100+ certification dossiers against BNSP requirements and documented missing files for audit readiness.",
+          "Compiled SKKNI-aligned certification question banks across multiple assessment formats."
+        ],
+        "id": [
+          "Memverifikasi 100+ berkas sertifikasi sesuai persyaratan BNSP dan mendokumentasikan berkas yang kurang untuk kesiapan audit.",
+          "Menyusun bank soal sertifikasi yang selaras SKKNI dalam berbagai format asesmen."
+        ]
+      }
+    },
+    {
+      "type": "Organization",
+      "org": "Student Government Association, Cakrawala University",
+      "period": { "en": "Jul 2026 – Present", "id": "Jul 2026 – Sekarang" },
+      "location": { "en": "South Jakarta", "id": "Jakarta Selatan" },
+      "role": {
+        "en": "Tech Sub-Division (Competitions) · Intellectual & Career Development",
+        "id": "Sub-Divisi Teknologi (Kompetisi) · Pengembangan Intelektual & Karier"
+      },
+      "points": {
+        "en": [
+          "Built an automated web scraper that aggregates external competition listings for university students.",
+          "Designed an interactive Looker Studio dashboard from student survey responses to support data-driven advocacy."
+        ],
+        "id": [
+          "Membangun web scraper otomatis yang menghimpun informasi kompetisi eksternal untuk mahasiswa.",
+          "Merancang dashboard Looker Studio interaktif dari hasil survei mahasiswa untuk mendukung advokasi berbasis data."
+        ]
+      }
+    }
+  ],
+  "skills": [
+    {
+      "group": { "en": "Data Engineering", "id": "Rekayasa Data" },
+      "items": ["dbt", "SQL", "PostgreSQL", "Docker", "Star schema modeling"]
+    },
+    {
+      "group": { "en": "Programming & Analytics", "id": "Pemrograman & Analitik" },
+      "items": ["Python", "Pandas", "NumPy", "Matplotlib", "Jupyter"]
+    },
+    {
+      "group": { "en": "Automation & Visualization", "id": "Otomasi & Visualisasi" },
+      "items": ["n8n", "Cloudflare Tunnel", "Web scraping", "Looker Studio"]
+    }
+  ],
+  "education": {
+    "school": "Cakrawala University",
+    "degree": {
+      "en": "Bachelor of Computer Science — Major in Data Science",
+      "id": "S1 Ilmu Komputer — Peminatan Data Science"
+    },
+    "period": { "en": "Jul 2025 – Expected Aug 2029", "id": "Jul 2025 – Perkiraan Agu 2029" },
+    "gpa": "3.98 / 4.00",
+    "honors": {
+      "en": "Achmad Zaky Foundation Scholarship Awardee (Jul 2025)",
+      "id": "Penerima Beasiswa Achmad Zaky Foundation (Jul 2025)"
+    }
+  },
+  "achievements": [
+    {
+      "title": { "en": "Achmad Zaky Foundation Scholarship", "id": "Beasiswa Achmad Zaky Foundation" },
+      "detail": { "en": "Awardee, Jul 2025", "id": "Penerima, Jul 2025" }
+    },
+    {
+      "title": { "en": "DataCamp Certifications", "id": "Sertifikasi DataCamp" },
+      "detail": {
+        "en": "Introduction to Relational Databases in SQL · Joining Data in SQL · Understanding Data Engineering (Aug 2026)",
+        "id": "Introduction to Relational Databases in SQL · Joining Data in SQL · Understanding Data Engineering (Agu 2026)"
+      }
+    }
+  ]
 }

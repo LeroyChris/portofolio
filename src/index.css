@@ -1,11 +1,65 @@
 @import "tailwindcss";
 
+/* Design tokens from getdesign.md DESIGN.md: spotify (see DESIGN.md).
+   Semantic vars flip between light/dark via the `.dark` class on <html>. */
+@theme inline {
+  --color-canvas: var(--c-canvas);
+  --color-surface: var(--c-surface);
+  --color-card: var(--c-card);
+  --color-ink: var(--c-ink);
+  --color-body: var(--c-body);
+  --color-mute: var(--c-mute);
+  --color-hairline: var(--c-hairline);
+  --color-outline: var(--c-outline);
+  --color-accent: var(--c-accent);
+  --color-accent-strong: var(--c-accent-strong);
+  --color-accent-text: var(--c-accent-text);
+  --color-on-accent: var(--c-on-accent);
+  --color-danger: var(--c-danger);
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  --c-canvas: #ffffff;
+  --c-surface: #f4f4f4;
+  --c-card: #ffffff;
+  --c-ink: #121212;
+  --c-body: #2b2b2b;
+  --c-mute: #6b6b6b;
+  --c-hairline: #e4e4e4;
+  --c-outline: #8c8c8c;
+  --c-accent: #1db954;
+  --c-accent-strong: #169c46;
+  --c-accent-text: #0f7b33;
+  --c-on-accent: #000000;
+  --c-danger: #c0392b;
+  color-scheme: light;
+}
+
+.dark {
+  --c-canvas: #121212;
+  --c-surface: #181818;
+  --c-card: #1f1f1f;
+  --c-ink: #ffffff;
+  --c-body: #e6e6e6;
+  --c-mute: #b3b3b3;
+  --c-hairline: #2a2a2a;
+  --c-outline: #7c7c7c;
+  --c-accent: #1ed760;
+  --c-accent-strong: #1db954;
+  --c-accent-text: #1ed760;
+  --c-on-accent: #000000;
+  --c-danger: #f3727f;
+  color-scheme: dark;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: #020617;
-  color: #e2e8f0;
+  background-color: var(--c-canvas);
+  color: var(--c-body);
   -webkit-font-smoothing: antialiased;
 }
